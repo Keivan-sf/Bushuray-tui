@@ -35,7 +35,7 @@ Bushuray will create its configuration file in `~/.config/bushuray/config.json` 
    }
 }
 ```
-- **socks-port**: Exposed local socks5 port
+- **socks-port**: Exposed local mixed port. Accepts both socks5 and http
 - **http-port**: Exposed local http port
 - **test-port-range**: Port range used for profile testing
 - **test-url**: The end-point which the connectivity of profiles will be tested on
